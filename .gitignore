@@ -1,0 +1,9 @@
+*.tmp
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/.kotlin/
+android/e2e/results/
+android/app/src/main/assets/books/
+android/gradle.local.sh
