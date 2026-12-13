@@ -37,3 +37,7 @@ adb install -r app/build/outputs/apk/release/app-release.apk
 ```
 
 The release build is signed with the debug key, because the app is meant to be sideloaded.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
